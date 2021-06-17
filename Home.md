@@ -11,4 +11,4 @@ Closed にしたい内容は [tsutaj.com](https://tsutaj.com) に設置してあ
 - [Twitter](https://twitter.com/tsutaj)
 - [hatenablog](https://tsutaj.hatenablog.com/)
 - [Scrapbox](https://scrapbox.io/tsutaj/)
-  - Wiki 書いてから思ったけど別にこっちにまとめてしまって良くないか？後でこの Wiki 消すかも。
+  - Wiki 書いてから思ったけど Scrapbox にまとめてしまって良くないか？後でこの Wiki 消すかも。
